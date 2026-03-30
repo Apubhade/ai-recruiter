@@ -1,0 +1,35 @@
+[
+  {
+    "name": "apu",
+    "email": "apurvabhade@gmail.com",
+    "password": "aram123",
+    "skills": [
+      "html"
+    ],
+    "experience": "1 month",
+    "projects": "cafe billing",
+    "summary": "Skilled in html with experience in 1 month"
+  },
+  {
+    "name": "apu",
+    "email": "apurvabhade@gmail.com",
+    "password": "aram123",
+    "skills": [
+      "html"
+    ],
+    "experience": "1 month",
+    "projects": "cafe billing",
+    "summary": "Skilled in html with experience in 1 month"
+  },
+  {
+    "name": "apurva",
+    "email": "apurvabhade@gmail.com",
+    "password": "123jfjd",
+    "skills": [
+      "html"
+    ],
+    "experience": "1 month",
+    "projects": "cafe billing",
+    "summary": "Skilled in html with experience in 1 month"
+  }
+]
